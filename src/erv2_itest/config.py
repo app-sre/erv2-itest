@@ -54,7 +54,7 @@ class ErvItestConfig(BaseSettings):
         settings_cls: type[BaseSettings],
         init_settings: PydanticBaseSettingsSource,
         env_settings: PydanticBaseSettingsSource,
-        dotenv_settings: PydanticBaseSettingsSource,  # ruff: ignore[unused-class-method-argument]
+        dotenv_settings: PydanticBaseSettingsSource,  # ruff: ignore[unused-class-method-parameter]
         file_secret_settings: PydanticBaseSettingsSource,
     ) -> tuple[PydanticBaseSettingsSource, ...]:
         """Explicit kwargs > env vars > the YAML file > field defaults."""

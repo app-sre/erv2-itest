@@ -74,11 +74,11 @@ class TerraformRunner:
     @staticmethod
     def run(
         *,
-        module: ModuleConfig | TerraformModuleConfig,  # ruff: ignore[unused-static-method-argument]
-        step: ScenarioStep,  # ruff: ignore[unused-static-method-argument]
-        input_path: Path,  # ruff: ignore[unused-static-method-argument]
-        work_dir: Path,  # ruff: ignore[unused-static-method-argument]
-        container_name: str,  # ruff: ignore[unused-static-method-argument]
+        module: ModuleConfig | TerraformModuleConfig,  # ruff: ignore[unused-static-method-parameter]
+        step: ScenarioStep,  # ruff: ignore[unused-static-method-parameter]
+        input_path: Path,  # ruff: ignore[unused-static-method-parameter]
+        work_dir: Path,  # ruff: ignore[unused-static-method-parameter]
+        container_name: str,  # ruff: ignore[unused-static-method-parameter]
     ) -> tuple[int, str]:
         message = "Terraform mode is not implemented yet"
         logger.info("    %s", message)
