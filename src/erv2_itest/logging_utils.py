@@ -55,7 +55,7 @@ class ConsoleHandler(logging.Handler):
             self._console.print(
                 self.format(record), soft_wrap=True, markup=False, highlight=False
             )
-        except Exception:  # ruff: ignore[blind-except]
+        except Exception:  # ruff: ignore[catch-exception-or-base-exception]
             # Matches logging.Handler's own documented emit() contract (see e.g.
             # the stdlib's StreamHandler.emit()): one bad log call must not crash
             # the whole run, so route it through handleError() instead.
